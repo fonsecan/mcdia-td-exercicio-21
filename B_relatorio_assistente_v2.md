@@ -35,3 +35,7 @@ A página geral dos canais da CAIXA descreve atendimento eletrônico 24 horas e 
 6. **Rastreabilidade:** incluídas data, fontes junto às afirmações e limitação da observação documental.
 
 Permanecem abertos os menus, os meios de identificação, o fornecedor, as integrações, os procedimentos de acessibilidade, as atribuições de supervisores e a forma de resolução de divergências. A inclusão desses elementos no mapa exige evidência ou identificação expressa como hipótese. A extensão da jornada e os atores que entrarão no mapa deverão ser decididos pelo estudante na entrevista.
+
+## Complemento após a auditoria GPT-6.2 Sol
+
+Este complemento foi escrito após a auditoria Sol da v1. A auditoria Sol da v2 analisou a versão anterior deste relatório, antes deste complemento. Sobre os pontos adicionais da auditoria v1: o empregador entrega o requerimento ao trabalhador formal e participa de etapa anterior à chamada, conforme a fonte gov.br citada acima; o FAQ também apresenta outros canais da CAIXA e sua inclusão dependerá do recorte. O TCU é possível ator do controle institucional do programa, mas sua participação em uma ligação específica não foi demonstrada. As fontes CAIXA e MTE são primárias para os serviços que anunciam, e não revelam por si a operação interna da central. Acessibilidade, fornecedor, autenticação e ligações entre sistemas permanecem em aberto. Para o mapa, cabe ao estudante decidir se incluirá empregador, canais alternativos e governança e como identificará relações não verificadas.
