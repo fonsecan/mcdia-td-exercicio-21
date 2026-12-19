@@ -39,3 +39,24 @@ Permanecem abertos os menus, os meios de identificação, o fornecedor, as integ
 ## Complemento após a auditoria GPT-6.2 Sol
 
 Este complemento foi escrito após a auditoria Sol da v1. A auditoria Sol da v2 analisou a versão anterior deste relatório, antes deste complemento. Sobre os pontos adicionais da auditoria v1: o empregador entrega o requerimento ao trabalhador formal e participa de etapa anterior à chamada, conforme a fonte gov.br citada acima; o FAQ também apresenta outros canais da CAIXA e sua inclusão dependerá do recorte. O TCU é possível ator do controle institucional do programa, mas sua participação em uma ligação específica não foi demonstrada. As fontes CAIXA e MTE são primárias para os serviços que anunciam, e não revelam por si a operação interna da central. Acessibilidade, fornecedor, autenticação e ligações entre sistemas permanecem em aberto. Para o mapa, cabe ao estudante decidir se incluirá empregador, canais alternativos e governança e como identificará relações não verificadas.
+
+## Complemento após a prévia — relações por etapa
+
+A prévia do Autograde apontou que faltava nomear canais e relacionar cada um à etapa, ao operador e ao trabalhador. Os caminhos abaixo são alternativas para consulta ou recebimento, não transferências automáticas da URA. [FAQ da CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/Paginas/default.aspx) · [Página do benefício na CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/Paginas/default.aspx)
+
+| Etapa | Direção da relação | Canal e função | Evidência |
+|---|---|---|---|
+| Consulta | Trabalhador → Atendimento CAIXA Cidadão, da CAIXA | Consulta telefônica da situação da parcela. | FAQ CAIXA. |
+| Consulta | Trabalhador → aplicativo Benefícios Sociais CAIXA ou Portal Cidadão CAIXA | Canais digitais da CAIXA apresentados no FAQ para consulta. | FAQ CAIXA. |
+| Consulta e movimentação | Trabalhador → aplicativo CAIXA Tem, da CAIXA | Consulta do benefício quando liberado e uso dos serviços disponíveis na conta. | Página do benefício na CAIXA. |
+| Acompanhamento | Trabalhador → Carteira de Trabalho Digital ou portal gov.br, do governo federal | Acompanha liberação, valor e parcelas da modalidade descrita no serviço. | [Serviço gov.br](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego). |
+| Recebimento | Pagamento → conta indicada pelo trabalhador, na CAIXA ou em outro banco | Crédito conforme as modalidades informadas pela CAIXA. | Página do benefício na CAIXA. |
+| Atendimento presencial | Trabalhador → central 158 → agendamento na Superintendência Regional do Trabalho | Possível alternativa para atendimento presencial, sujeita às condições do serviço. | Página do benefício na CAIXA. |
+
+Este complemento foi acrescentado após a segunda auditoria e a prévia; não estava disponível quando o Sol examinou a versão anterior.
+
+## Canais e perguntas para a entrevista
+
+A página de canais da CAIXA também lista SAC, ouvidoria e atendimento acessível. Esses canais têm finalidades próprias de atendimento, reclamação ou acessibilidade; sua existência não comprova encaminhamento automático a partir da URA do seguro-desemprego. [Canais CAIXA](https://www.caixa.gov.br/atendimento/Paginas/default.aspx)
+
+Para orientar as escolhas do estudante: qual dúvida motiva a ligação? A jornada termina na resposta da CAIXA ou segue por canais alternativos? A pessoa de apoio deve aparecer? Sistemas e organizações serão atores separados? O mapa deve incluir controle institucional? Como mostrar um atendimento sem resposta e uma conexão ainda não comprovada? Essas perguntas foram propostas para orientar a entrevista, cujas respostas estão em C_grill_transcript.md.

@@ -35,3 +35,27 @@ As páginas do MTE e da CAIXA são fontes institucionais diretas para as informa
 ## Perguntas para a entrevista
 
 Em resposta à segunda auditoria, ficam as decisões a tomar com o estudante: qual dúvida motiva a ligação? O mapa termina com a resposta da CAIXA ou inclui eventual consulta ao MTE? Empregador e TCU entram como contexto? Sistemas e canais aparecem como atores separados? Como representar relações possíveis ainda sem fonte? Como indicar uma chamada sem resolução e uma alternativa acessível? A entrevista deve registrar as respostas reais e não presumir decisões.
+
+## Complemento após a prévia do Autograde
+
+A segunda auditoria pediu que a orientação da CAIXA aparecesse de forma explícita: para dúvidas sobre a concessão e o valor do benefício, a CAIXA orienta consultar os canais digitais do MTE, incluindo a Carteira de Trabalho Digital e o portal gov.br. Essa orientação é uma alternativa para o trabalhador, e não comprova transferência automática da ligação. [FAQ CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/Paginas/default.aspx)
+
+A segunda auditoria também pediu distinguir a etapa de recebimento: a CAIXA informa que o pagamento pode ser creditado na conta indicada pelo trabalhador, seja conta CAIXA ou conta de outro banco, conforme as condições do serviço. A mesma página informa que o atendimento presencial em unidades das Superintendências Regionais do Trabalho ocorre após agendamento pela central 158. Esses caminhos ficam como contexto da pesquisa, pois o estudante escolheu encerrar o mapa na consulta à CAIXA. [Página do benefício na CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/Paginas/default.aspx)
+
+## Relações, interlocutores e evidências
+
+Este quadro complementa a tabela anterior em resposta ao pedido da segunda auditoria por etapa, interlocutor e fonte explícitos. As relações condicionais não demonstram um encaminhamento real em uma ligação específica.
+
+| Elemento | Etapa | Interlocutor | Fonte ou limite |
+|---|---|---|---|
+| Trabalhador | Consulta | Central CAIXA Cidadão | [FAQ CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/Paginas/default.aspx) |
+| CAIXA | Consulta e pagamento | Trabalhador | [Serviço CAIXA](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/Paginas/default.aspx) |
+| Central CAIXA Cidadão | Consulta | Trabalhador | FAQ CAIXA. |
+| Atendimento eletrônico / URA | Consulta | Trabalhador | [Canais CAIXA](https://www.caixa.gov.br/atendimento/Paginas/default.aspx); menu específico a confirmar. |
+| Atendente humano | Possível atendimento | Trabalhador | Canais CAIXA; passagem específica da URA a confirmar. |
+| MTE | Gestão do benefício | Trabalhador | [Serviço gov.br](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego). |
+| Central 158 | Informação e eventual agendamento | Trabalhador | [Central 158](https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2023/marco/central-alo-trabalho-158). |
+| Carteira de Trabalho Digital e portal gov.br | Solicitação e acompanhamento | Trabalhador | Serviço gov.br. |
+| Empregador | Antes da solicitação | Trabalhador formal | Serviço gov.br, documento do requerimento. |
+| Superintendência Regional do Trabalho | Possível atendimento presencial | Trabalhador | [Serviço de recurso](https://www.gov.br/pt-br/servicos/cadastrar-recurso-relativo-ao-seguro-desemprego); condições aplicáveis a cada caso. |
+| TCU | Controle institucional | Programa e órgãos responsáveis | Evidência de auditoria específica a confirmar; participação na ligação não comprovada. |

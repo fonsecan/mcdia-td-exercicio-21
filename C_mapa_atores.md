@@ -32,3 +32,7 @@ Linhas pontilhadas indicam participação opcional, relação institucional cont
 | Ministério do Trabalho e Emprego | Órgão público | Responsável pelo serviço e pela definição de valor e quantidade de parcelas. | [Serviço no gov.br](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego) e FAQ CAIXA. |
 
 Os canais alternativos do MTE foram deixados fora do desenho por escolha do estudante na rodada 7. Sua existência e a orientação da CAIXA para dúvidas de concessão e valor continuam registradas na [pesquisa final](B_relatorio_assistente_v3.md).
+
+## Relações e responsabilidades
+
+O trabalhador inicia a consulta junto ao Atendimento CAIXA Cidadão; uma pessoa de apoio pode ajudá-lo opcionalmente. A CAIXA disponibiliza o canal, que oferece atendimento eletrônico e humano em condições divulgadas pela instituição. A operação concreta entre a URA e o atendente permanece a confirmar. O sistema de informações sobre parcelas é uma hipótese de apoio à consulta, sem acesso ou integração comprovados. O trabalhador recebe uma resposta sobre a situação ou termina a chamada sem resposta clara. O MTE é responsável pelo serviço do seguro-desemprego e pelas definições de valor e quantidade indicadas pela CAIXA; sua inclusão mostra a responsabilidade institucional e não uma participação direta comprovada na ligação. [Canais CAIXA](https://www.caixa.gov.br/atendimento/Paginas/default.aspx) · [Serviço gov.br](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego)
